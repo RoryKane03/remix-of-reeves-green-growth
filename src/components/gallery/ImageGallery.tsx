@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { cdnImage, cdnSrcSet } from '@/utils/netlifyImage';
 import Lightbox from './Lightbox';
 import CategoryDescription from './CategoryDescription';
+import storageYardHedge from '@/assets/hedge-cutting-storage-yard-boundary.jpg.asset.json';
 
 type FilterType = 'tree-work' | 'hedge-cutting' | 'stump-grinding' | 'site-clearance';
 
@@ -13,6 +14,12 @@ interface GalleryImage {
 }
 
 const galleryImages: GalleryImage[] = [
+  {
+    id: 2087,
+    src: import.meta.env.DEV ? storageYardHedge.url : `/lovable-uploads/${storageYardHedge.original_filename}`,
+    alt: "Tall evergreen boundary hedge beside rows of storage containers in a commercial yard, with an orange wood chipper and work vehicles below under a blue autumn sky",
+    category: "hedge-cutting"
+  },
   {
     id: 2073,
     src: "/lovable-uploads/tree-work-felling-pub-bucking-rounds.jpg",
