@@ -4,6 +4,7 @@ import Lightbox from './Lightbox';
 import CategoryDescription from './CategoryDescription';
 import storageYardHedge from '@/assets/hedge-cutting-storage-yard-boundary.jpg.asset.json';
 import tennisCourtHedgeCloseup from '@/assets/hedge-cutting-tennis-court-hedge-closeup.jpg.asset.json';
+import stumpGrindingWalkbehind from '@/assets/stump-grinding-walkbehind-roadside-bromsgrove.jpg.asset.json';
 
 type FilterType = 'tree-work' | 'hedge-cutting' | 'stump-grinding' | 'site-clearance';
 
@@ -621,6 +622,12 @@ const galleryImages: GalleryImage[] = [
     src: "/lovable-uploads/site-clearance-residential-land-clearing.jpg",
     alt: "Residential land clearing and vegetation removal with wood chip mulch at bungalow property",
     category: "site-clearance"
+  },
+  {
+    id: 2089,
+    src: import.meta.env.DEV ? stumpGrindingWalkbehind.url : `/lovable-uploads/${stumpGrindingWalkbehind.original_filename}`,
+    alt: "Reeves operator in hi-vis orange PPE and a white helmet with ear defenders grinding a stump with a red walk-behind stump grinder on a roadside verge, with wood chips, a trimmed hedge and a Bromsgrove road sign behind",
+    category: "stump-grinding"
   },
   {
     id: 2084,
