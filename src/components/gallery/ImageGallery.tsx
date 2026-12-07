@@ -3,6 +3,7 @@ import { cdnImage, cdnSrcSet } from '@/utils/netlifyImage';
 import Lightbox from './Lightbox';
 import CategoryDescription from './CategoryDescription';
 import storageYardHedge from '@/assets/hedge-cutting-storage-yard-boundary.jpg.asset.json';
+import tennisCourtHedgeCloseup from '@/assets/hedge-cutting-tennis-court-hedge-closeup.jpg.asset.json';
 
 type FilterType = 'tree-work' | 'hedge-cutting' | 'stump-grinding' | 'site-clearance';
 
@@ -14,6 +15,12 @@ interface GalleryImage {
 }
 
 const galleryImages: GalleryImage[] = [
+  {
+    id: 2088,
+    src: import.meta.env.DEV ? tennisCourtHedgeCloseup.url : `/lovable-uploads/${tennisCourtHedgeCloseup.original_filename}`,
+    alt: "Tall evergreen privacy hedge trimmed to a crisp flat top and flat face, seen from inside an outdoor hard-surface tennis court with the net and a taut guide string in the foreground",
+    category: "hedge-cutting"
+  },
   {
     id: 2087,
     src: import.meta.env.DEV ? storageYardHedge.url : `/lovable-uploads/${storageYardHedge.original_filename}`,
