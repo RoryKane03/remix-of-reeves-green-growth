@@ -5,6 +5,7 @@ import CategoryDescription from './CategoryDescription';
 import storageYardHedge from '@/assets/hedge-cutting-storage-yard-boundary.jpg.asset.json';
 import tennisCourtHedgeCloseup from '@/assets/hedge-cutting-tennis-court-hedge-closeup.jpg.asset.json';
 import stumpGrindingWalkbehind from '@/assets/stump-grinding-walkbehind-roadside-bromsgrove.jpg.asset.json';
+import cherryPickerVanHedge from '@/assets/hedge-cutting-cherry-picker-van-tall-hedge.jpg.asset.json';
 
 type FilterType = 'tree-work' | 'hedge-cutting' | 'stump-grinding' | 'site-clearance';
 
@@ -16,6 +17,12 @@ interface GalleryImage {
 }
 
 const galleryImages: GalleryImage[] = [
+  {
+    id: 2090,
+    src: import.meta.env.DEV ? cherryPickerVanHedge.url : `/lovable-uploads/${cherryPickerVanHedge.original_filename}`,
+    alt: "White van-mounted cherry picker with a blue Ascendant access boom parked on a tarmac drive in front of a tall, freshly trimmed dark evergreen boundary hedge beside a red-brick home",
+    category: "hedge-cutting"
+  },
   {
     id: 2088,
     src: import.meta.env.DEV ? tennisCourtHedgeCloseup.url : `/lovable-uploads/${tennisCourtHedgeCloseup.original_filename}`,
